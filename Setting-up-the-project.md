@@ -1,4 +1,3 @@
-# Setting up the project
 ## 1. First you need to have a SQL Database such as mySQL or MariaDB instaleld on your machine
 
 ## 2. Now you need to create an ".env" file in the main root 
